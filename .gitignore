@@ -1,0 +1,22 @@
+# Python virtual environments
+.venv/
+.venv*/
+env/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Local runtime state & secrets
+chat_sessions.json
+.streamlit/secrets.toml
+
+# IDE and OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
